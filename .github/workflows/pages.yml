@@ -37,6 +37,7 @@ jobs:
           mkdir -p _site/js/packs
           cp -r site/. _site/
           cp src/shared/pixel.js _site/js/
+          cp src/achievements.js _site/js/
           cp src/packs/*.js _site/js/packs/
           cp src/shop/catalogue.js _site/js/shop.js   # Bitty Shop prices for the Buddy Book
           rm -f _site/js/packs/index.js _site/js/packs/mitty.js _site/js/packs/rider.js   # private packs (Mitty, Rider): never on the website
