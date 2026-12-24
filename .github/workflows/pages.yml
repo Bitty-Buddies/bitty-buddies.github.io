@@ -39,6 +39,7 @@ jobs:
           cp src/shared/pixel.js _site/js/
           cp src/achievements.js _site/js/
           cp src/shared/banners.js _site/js/
+          cp src/shared/i18n.js src/shared/i18n-ach.js _site/js/   # languages (the same engine and achievement words as the app)
           cp src/packs/*.js _site/js/packs/
           cp src/shop/catalogue.js _site/js/shop.js   # Bitty Shop prices for the Buddy Book
           rm -f _site/js/packs/index.js _site/js/packs/mitty.js _site/js/packs/rider.js _site/js/packs/nightshift.js   # private packs (Mitty, Rider) and the unreleased Night Shift: never on the website
